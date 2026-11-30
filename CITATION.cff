@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these skills, please cite them as below."
+title: "AI Scaffolding"
+abstract: >-
+  Custom Claude Code skills (agent skills) for academic statistics work:
+  R development, simulation studies, HPC, peer review, reproducibility
+  review of code and data supplements, scientific writing, LaTeX/Quarto,
+  and teaching.
+type: software
+authors:
+  - family-names: "Scheipl"
+    given-names: "Fabian"
+    affiliation: "LMU München"
+repository-code: "https://github.com/slds-lmu/ai-scaffolding"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: 2026-11-30
+keywords:
+  - agent skills
+  - Claude Code
+  - reproducibility
+  - statistics
+  - R
