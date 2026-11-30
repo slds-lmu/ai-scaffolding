@@ -100,4 +100,14 @@ Claude Code discovers the skills at the next session start.
   [`r-cran-extrachecks`](https://github.com/posit-dev/skills/blob/main/r-lib/r-cran-extrachecks/SKILL.md)[^thx]
   checklist and adds rhub, revdep, pkgdown, and parallelized execution on top.
 
+## License and citation
+
+Licensed under [CC-BY-4.0](LICENSE). Exception:
+[`cran-extrachecks.md`](skills/cran-submission/references/cran-extrachecks.md)
+adapts material from [posit-dev/skills](https://github.com/posit-dev/skills),
+© 2025 Posit PBC, used under the MIT License.
+
+To cite this repository, see [`CITATION.cff`](CITATION.cff); each release is
+archived on Zenodo with a DOI.
+
 [^thx]: TY [@jemus42](https://github.com/jemus42) for the pointer
